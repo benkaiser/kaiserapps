@@ -5,11 +5,11 @@ const play = (id) => ({
   url: `https://play.google.com/store/apps/details?id=${id}&hl=en_AU`,
 });
 
-const apple = (listing) => ({
+const apple = (listing, storefront = 'au') => ({
   label: 'App Store',
   store: 'app-store',
   caption: 'Download on the',
-  url: `https://apps.apple.com/au/app/${listing}`,
+  url: `https://apps.apple.com/${storefront}/app/${listing}`,
 });
 
 const feature = (title, description) => ({ title, description });
@@ -317,12 +317,15 @@ export const productGroups = [
       slug: 'ai-bible-plan',
       name: 'AI Bible Plan',
       theme: 'product-slate',
-      platforms: 'Web · Android',
+      platforms: 'Web · iOS · Android',
       headline: 'A Scripture plan for your season.',
       pitch: 'Find a Bible reading plan for a topic or season of life, read at your own pace, or listen when your hands are busy.',
       description: 'Choose a plan you can come back to tomorrow. Preview the passages, read one day at a time in the Berean Standard Bible, or listen to that day’s narrated readings in sequence.',
-      links: [{ label: 'Open AI Bible Plan', url: 'https://aibibleplan.org/' }, play('org.aibibleplan.app')],
-      availability: 'Available on the web and Android. The iOS app is awaiting App Store review.',
+      links: [
+        { label: 'Open AI Bible Plan', url: 'https://aibibleplan.org/' },
+        apple('ai-bible-plan/id6829576843', 'us'),
+        play('org.aibibleplan.app'),
+      ],
       layout: 'portrait',
       hero: [
         shot('A day’s Scripture reading and the audio playback control', 675, 1200, 'reading', 'Read or listen'),
