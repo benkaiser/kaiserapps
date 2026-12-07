@@ -288,10 +288,10 @@ export const productGroups = [
       pitch: 'A video wall for Meta Quest that lays the videos from your chosen folders into a tidy grid around you and plays up to 16 at once.',
       description: 'Pick the folders on your headset and VidGrid fills a fixed grid in front of you with shuffled videos. Look at one to hear it, skip or rewind it with a button, and push the whole wall closer or further away.',
       links: [
+        { label: 'Get it on Meta Horizon Store', url: 'https://www.meta.com/en-gb/experiences/vidgrid/1411051498762311/' },
         { label: 'Support', url: './vidgrid/support', internal: true },
         { label: 'Privacy policy', url: './vidgrid/privacy', internal: true },
       ],
-      availability: 'Coming soon to the Meta Horizon Store.',
       layout: 'landscape',
       hero: [shot('VidGrid artwork: a curved wall of glowing video panels beside the VidGrid wordmark', 1120, 630)],
       featureHeading: 'A wall of video that stays out of your way',
